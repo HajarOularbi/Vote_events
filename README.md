@@ -8,6 +8,11 @@ Application web permettant aux étudiants de s'inscrire / se connecter avec leur
 - **Cloud Firestore** (temps réel avec `onSnapshot`)
 - **Firebase Hosting** (déploiement)
 
+## Liens
+
+- **Dépôt GitHub** : [github.com/HajarOularbi/Vote_events](https://github.com/HajarOularbi/Vote_events) (branche `tp6-vote-events`)
+- **Application déployée** : [tp6-vote-events.web.app](https://tp6-vote-events.web.app/login)
+
 ## Structure
 ```
 src/
